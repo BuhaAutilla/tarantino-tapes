@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Tarantino tapes</title>
+<meta name="claude:search" content="Interactive Quentin Tarantino filmography in English, Ukrainian and Russian. A timeline from 1987 shows where he directs, writes, acts or produces, and each row opens into a halftone poster page. It also counts bare feet, severed body parts, guns, curses and deaths, and has a searchable cast explorer. Red, black and yellow. Also: Tarantino movie stats, fan site.">
+<meta name="description" content="Every film Quentin Tarantino directed, wrote, acted in or produced, with counts of feet, guns, severed parts, curses and deaths.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Sofia+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header id="top">
+  <div class="topline">
+    <nav>
+      <a href="#chrono" data-i18n="timeline"></a><a href="#counts" data-i18n="autopsy"></a>
+      <a href="#actors" data-i18n="actors"></a><a href="#links" data-i18n="links"></a><a href="#order" data-i18n="order"></a>
+    </nav>
+    <div id="langs" role="group" aria-label="Language"></div>
+  </div>
+  <h1><span class="a" data-i18n="hero" aria-hidden="true">Tarantino</span><span class="b" data-i18n="hero" aria-hidden="true">Tarantino</span></h1>
+  <div class="lead"><p data-i18n="lead"></p><div id="sum"></div></div>
+</header>
+<main>
+  <section id="chrono" class="band">
+    <div class="in"><h2 data-i18n="timeline"></h2><div class="chips" id="roles"></div><p id="seen" aria-live="polite"></p></div>
+    <div id="list"></div>
+  </section>
+  <section id="counts" class="band"><div class="in">
+    <h2 data-i18n="autopsy"></h2><p class="intro" data-i18n="autopsyIntro"></p>
+    <div id="metrics"></div><div id="rows" aria-live="polite"></div>
+    <h3 class="sub" data-i18n="barcode"></h3><p data-i18n="barcodeIntro"></p>
+    <div class="chips dark" id="layers"></div><p id="read" aria-live="polite"></p><div id="strips"></div>
+    <p class="src"><span data-i18n="method"></span>
+      <a href="https://letterboxd.com/planettelex/list/quentin-tarantinos-films-ranked-by-amount/">Letterboxd</a>,
+      <a href="https://famabara.com/posts/1151">Famabara</a>, <a href="https://www.imfdb.org/wiki/Main_Page">IMFDB</a>,
+      <a href="https://github.com/fivethirtyeight/data/tree/master/tarantino">FiveThirtyEight</a>,
+      <a href="https://www.slashfilm.com/652053/the-quentin-tarantino-movie-with-the-highest-body-count/">SlashFilm</a>,
+      <a href="https://allouttabubblegum.com/new-home/inglorious-basterds-2009-body-count-breakdown/">All Outta Bubblegum</a>.</p>
+  </div></section>
+  <section id="actors" class="band"><div class="in">
+    <h2 data-i18n="actors"></h2><p class="intro" data-i18n="actorsIntro"></p>
+    <div class="tools"><input id="q" type="search"><div class="chips"><button id="all"></button></div></div>
+    <div class="two"><div id="wall"></div><div id="card" aria-live="polite"></div></div>
+  </div></section>
+  <section id="links" class="band"><div class="in"><h2 data-i18n="linksTitle"></h2><div id="web"></div></div></section>
+  <section id="order" class="band"><div class="in">
+    <h2 data-i18n="order"></h2><p class="intro" data-i18n="orderIntro"></p>
+    <div class="chips" id="stories"></div><div class="chips" id="ways"></div><ol id="beats"></ol>
+  </div></section>
+</main>
+<footer class="band"><div class="in">
+  <p data-i18n="disclaimer"></p><p><span data-i18n="scopeNote"></span> <a href="https://en.wikipedia.org/wiki/Quentin_Tarantino_filmography">Wikipedia</a>.</p>
+  <a href="#top" data-i18n="toTop"></a>
+</div></footer>
+<svg hidden>
+  <symbol id="i-feet" viewBox="0 0 30 48"><path d="M8 18C3 24 7 30 8 35c1 7 2 12 8 12s8-6 6-13c-1-5 4-10 1-16C21 13 12 13 8 18z"/><circle cx="6" cy="9" r="4.6"/><circle cx="14" cy="6" r="3"/><circle cx="20" cy="7" r="2.6"/><circle cx="25" cy="10" r="2.3"/><circle cx="28" cy="14.5" r="2"/></symbol>
+  <symbol id="i-guns" viewBox="0 0 66 48"><path fill-rule="evenodd" d="M3 8h56l3-3v14l-4 1H37l-2 9q-1 3-4 3h-7l-4 14H5l7-25-3-3H3zM26 21l-1 6h6l2-6z"/></symbol>
+  <symbol id="i-parts" viewBox="0 0 40 48"><path d="M8 34V14a3 3 0 0 1 6 0V5a3 3 0 0 1 6 0V3a3 3 0 0 1 6 0v4a3 3 0 0 1 6 0v17l3-4a3 3 0 0 1 5 3L31 36z"/><path fill="#dc1010" d="M8 37h23v4l-3 5-4-4-4 6-4-6-4 4-4-5z"/></symbol>
+</svg>
+</body>
+</html>
